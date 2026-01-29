@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube No Ads</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-container" id="refresh-trigger">
+            <img src="youtube_web.png" alt="Logo" class="main-logo">
+            <span class="brand-name">YouTube No Ads</span>
+        </div>
+        
+        <div class="search-floating">
+            <input type="text" placeholder="Cari video viral..." id="search-input">
+            <button id="search-btn">🔍</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="section-title">
+            <h2>Beranda Viral</h2>
+            <span class="status-badge">Live Updates</span>
+        </div>
+
+        <div class="video-grid" id="video-display">
+            <div class="video-card">
+                <button class="remove-btn">×</button>
+                <div class="thumbnail-placeholder"></div>
+                <div class="video-info">
+                    <h3 class="video-title">Loading Premium Content...</h3>
+                    <p class="video-meta">Viral • Just now</p>
+                </div>
+            </div>
+            </div>
+    </main>
+
+    <nav class="side-menu">
+        <button class="menu-item active">🏠 Beranda</button>
+        <button class="menu-item">📜 History <small>(1M Limit)</small></button>
+    </nav>
+
+</body>
+</html>
